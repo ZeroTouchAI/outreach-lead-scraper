@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-27T23:16:03.537Z",
+  "lastUpdated": "2026-11-28T20:48:33.170Z",
   "current": {
     "category": "martial arts studio",
-    "cityIndex": 7,
+    "cityIndex": 9,
     "totalCities": 22,
-    "nextCity": "Mississauga, ON"
+    "nextCity": "Caledon, ON"
   },
   "leaderboard": {
     "completed": [
@@ -163,7 +163,7 @@
     ],
     "active": {
       "category": "martial arts studio",
-      "leadsEnriched": 3,
+      "leadsEnriched": 4,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -171,23 +171,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "category": "martial arts studio",
-      "city": "East York, ON",
+      "city": "Brampton, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 54,
-      "serpApiCalls": 33
+      "placesApiCalls": 56,
+      "serpApiCalls": 34
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 37
+    "projectedMonthlySerpApiCalls": 36
   },
   "totals": {
-    "totalLeadsFound": 366,
+    "totalLeadsFound": 367,
     "totalEmailsFound": 13,
     "totalEmailsSent": 13,
     "totalNeedsReview": 0,
@@ -198,24 +198,6 @@
     "categoriesPending": 17
   },
   "dailyHistory": [
-    {
-      "date": "2026-09-29",
-      "category": "bakery",
-      "city": "Oakville, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-09-29",
-      "category": "bakery",
-      "city": "Burlington, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-09-30",
       "category": "bakery",
@@ -1276,6 +1258,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-11-28",
+      "category": "martial arts studio",
+      "city": "Mississauga, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-11-28",
+      "category": "martial arts studio",
+      "city": "Brampton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
       "emailsFound": 0
     }
   ],

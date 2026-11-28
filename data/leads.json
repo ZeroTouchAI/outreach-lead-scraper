@@ -5929,5 +5929,21 @@
     "emailSource": null,
     "foundAt": "2026-11-27T21:51:17.846Z",
     "lastUpdatedAt": "2026-11-27T21:51:19.871Z"
+  },
+  {
+    "placeId": "ChIJycuoQi9AK4gRh_bq0ETZPV4",
+    "name": "Black Belt World Mississauga",
+    "address": "1170 Burnhamthorpe Rd W #2, Mississauga, ON L5C 4E6, Canada",
+    "phone": "+1 905-803-1079",
+    "category": "martial arts studio",
+    "searchLocation": "Mississauga, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=6790822702730638983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-11-28T20:48:30.805Z",
+    "lastUpdatedAt": "2026-11-28T20:48:32.682Z"
   }
 ]
