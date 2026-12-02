@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-01T05:35:13.398Z",
+  "lastUpdated": "2026-12-02T11:39:35.574Z",
   "current": {
     "category": "martial arts studio",
-    "cityIndex": 13,
+    "cityIndex": 15,
     "totalCities": 22,
-    "nextCity": "Newmarket, ON"
+    "nextCity": "Oshawa, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,16 +171,16 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "category": "martial arts studio",
-      "city": "Richmond Hill, ON",
+      "city": "Aurora, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 0,
       "leadsFound": 0,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 2,
+      "placesApiCalls": 4,
       "serpApiCalls": 0
     },
     "serpApiFreeTierLimit": 250,
@@ -198,24 +198,6 @@
     "categoriesPending": 17
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-02",
-      "category": "catering company",
-      "city": "Scarborough, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-02",
-      "category": "catering company",
-      "city": "Etobicoke, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-03",
       "category": "catering company",
@@ -1273,6 +1255,24 @@
       "date": "2026-12-01",
       "category": "martial arts studio",
       "city": "Richmond Hill, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-02",
+      "category": "martial arts studio",
+      "city": "Newmarket, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-02",
+      "category": "martial arts studio",
+      "city": "Aurora, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 0,
       "leadsFound": 0,
