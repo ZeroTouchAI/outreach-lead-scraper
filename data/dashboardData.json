@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:43:52.051Z",
+  "lastUpdated": "2026-12-03T17:04:41.104Z",
   "current": {
     "category": "martial arts studio",
     "cityIndex": 17,
@@ -189,7 +189,7 @@
   "totals": {
     "totalLeadsFound": 371,
     "totalEmailsFound": 15,
-    "totalEmailsSent": 13,
+    "totalEmailsSent": 15,
     "totalNeedsReview": 0,
     "totalCategories": 28,
     "categoriesCompleted": 19,
@@ -1288,17 +1288,17 @@
       "emailSource": "https://www.facebook.com/masterrim/?locale=sv_SE",
       "phone": "+1 905-655-1112",
       "foundAt": "2026-12-03T15:43:45.545Z",
-      "sent": false,
+      "sent": true,
       "sendFailed": false,
       "skipped": false,
-      "emailedAt": null,
+      "emailedAt": "2026-12-03T17:04:40.556Z",
       "failedAt": null,
       "emailError": null,
       "placeId": "ChIJ4QzR6TwZ1YkRgjJakhI3y_M",
       "needsReview": false,
       "reviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
       "emailSnippet": "We're an internationally acclaimed martial arts academy that provides quality Taekwondo instruction. +1 587-890-8220 … 587-890-8220 info@masterrim.com",
-      "sendAttempts": 0,
+      "sendAttempts": 1,
       "maxAttempts": 5
     },
     {
@@ -1309,17 +1309,17 @@
       "emailSource": "https://www.instagram.com/p/DIB3uNdOqwh/",
       "phone": "+1 905-442-1114",
       "foundAt": "2026-12-03T15:43:44.848Z",
-      "sent": false,
+      "sent": true,
       "sendFailed": false,
       "skipped": false,
-      "emailedAt": null,
+      "emailedAt": "2026-12-03T17:04:39.960Z",
       "failedAt": null,
       "emailError": null,
       "placeId": "ChIJ__8_Ys80K4gRJkoIbAltaAs",
       "needsReview": false,
       "reviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
       "emailSnippet": "✓ Beginners welcome ✓ Improve strength, focus, and confidence. Call us at (705) 759-8552 to register or email ssmikdkarate@gmail.com",
-      "sendAttempts": 0,
+      "sendAttempts": 1,
       "maxAttempts": 5
     },
     {

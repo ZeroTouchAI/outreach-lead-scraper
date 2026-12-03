@@ -5956,14 +5956,17 @@
     "primaryType": "sports_school",
     "googleMapsUrl": "https://maps.google.com/?cid=822026819229731366&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hasWebsite": false,
-    "status": "enriched",
+    "status": "emailed",
     "email": "ssmikdkarate@gmail.com",
     "emailSource": "https://www.instagram.com/p/DIB3uNdOqwh/",
     "foundAt": "2026-12-03T15:43:44.848Z",
     "lastUpdatedAt": "2026-12-03T15:43:47.152Z",
     "emailConfidence": "review",
     "emailReviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
-    "emailSnippet": "✓ Beginners welcome ✓ Improve strength, focus, and confidence. Call us at (705) 759-8552 to register or email ssmikdkarate@gmail.com"
+    "emailSnippet": "✓ Beginners welcome ✓ Improve strength, focus, and confidence. Call us at (705) 759-8552 to register or email ssmikdkarate@gmail.com",
+    "emailedAt": "2026-12-03T17:04:39.960Z",
+    "resendId": "01a23cdd-83dd-74a4-b3a6-a9acaeb70f57",
+    "sendAttempts": 1
   },
   {
     "placeId": "ChIJG3CQ_BIe1YkRCDKHduMPmMA",
@@ -6007,13 +6010,16 @@
     "primaryType": "sports_school",
     "googleMapsUrl": "https://maps.google.com/?cid=17567195324393075330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hasWebsite": false,
-    "status": "enriched",
+    "status": "emailed",
     "email": "info@masterrim.com",
     "emailSource": "https://www.facebook.com/masterrim/?locale=sv_SE",
     "foundAt": "2026-12-03T15:43:45.545Z",
     "lastUpdatedAt": "2026-12-03T15:43:51.712Z",
     "emailConfidence": "review",
     "emailReviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
-    "emailSnippet": "We're an internationally acclaimed martial arts academy that provides quality Taekwondo instruction. +1 587-890-8220 … 587-890-8220 info@masterrim.com"
+    "emailSnippet": "We're an internationally acclaimed martial arts academy that provides quality Taekwondo instruction. +1 587-890-8220 … 587-890-8220 info@masterrim.com",
+    "emailedAt": "2026-12-03T17:04:40.556Z",
+    "resendId": "01a23cdd-8639-7160-b227-8c9ebcc4abf1",
+    "sendAttempts": 1
   }
 ]
