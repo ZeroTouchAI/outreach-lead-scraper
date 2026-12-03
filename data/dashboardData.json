@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-02T12:57:39.770Z",
+  "lastUpdated": "2026-12-03T15:43:52.051Z",
   "current": {
     "category": "martial arts studio",
-    "cityIndex": 15,
+    "cityIndex": 17,
     "totalCities": 22,
-    "nextCity": "Oshawa, ON"
+    "nextCity": "Ajax, ON"
   },
   "leaderboard": {
     "completed": [
@@ -163,32 +163,32 @@
     ],
     "active": {
       "category": "martial arts studio",
-      "leadsEnriched": 4,
-      "emailsFound": 0,
-      "hitRate": 0
+      "leadsEnriched": 8,
+      "emailsFound": 2,
+      "hitRate": 0.25
     },
     "queuedCount": 8
   },
   "usage": {
     "today": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "category": "martial arts studio",
-      "city": "Aurora, ON",
+      "city": "Whitby, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 1
     },
     "thisMonth": {
-      "placesApiCalls": 4,
-      "serpApiCalls": 0
+      "placesApiCalls": 6,
+      "serpApiCalls": 4
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 0
+    "projectedMonthlySerpApiCalls": 41
   },
   "totals": {
-    "totalLeadsFound": 367,
-    "totalEmailsFound": 13,
+    "totalLeadsFound": 371,
+    "totalEmailsFound": 15,
     "totalEmailsSent": 13,
     "totalNeedsReview": 0,
     "totalCategories": 28,
@@ -198,24 +198,6 @@
     "categoriesPending": 17
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-03",
-      "category": "catering company",
-      "city": "York, Toronto, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-03",
-      "category": "catering company",
-      "city": "East York, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-04",
       "category": "catering company",
@@ -1277,9 +1259,69 @@
       "serpApiCalls": 0,
       "leadsFound": 0,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-03",
+      "category": "martial arts studio",
+      "city": "Oshawa, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 1
+    },
+    {
+      "date": "2026-12-03",
+      "category": "martial arts studio",
+      "city": "Whitby, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 1
     }
   ],
   "reachedCompanies": [
+    {
+      "name": "Master Rim's Tae Kwon Do - School of Martial Arts",
+      "category": "martial arts studio",
+      "location": "Whitby, ON",
+      "email": "info@masterrim.com",
+      "emailSource": "https://www.facebook.com/masterrim/?locale=sv_SE",
+      "phone": "+1 905-655-1112",
+      "foundAt": "2026-12-03T15:43:45.545Z",
+      "sent": false,
+      "sendFailed": false,
+      "skipped": false,
+      "emailedAt": null,
+      "failedAt": null,
+      "emailError": null,
+      "placeId": "ChIJ4QzR6TwZ1YkRgjJakhI3y_M",
+      "needsReview": false,
+      "reviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
+      "emailSnippet": "We're an internationally acclaimed martial arts academy that provides quality Taekwondo instruction. +1 587-890-8220 … 587-890-8220 info@masterrim.com",
+      "sendAttempts": 0,
+      "maxAttempts": 5
+    },
+    {
+      "name": "Karate Oshawa",
+      "category": "martial arts studio",
+      "location": "Oshawa, ON",
+      "email": "ssmikdkarate@gmail.com",
+      "emailSource": "https://www.instagram.com/p/DIB3uNdOqwh/",
+      "phone": "+1 905-442-1114",
+      "foundAt": "2026-12-03T15:43:44.848Z",
+      "sent": false,
+      "sendFailed": false,
+      "skipped": false,
+      "emailedAt": null,
+      "failedAt": null,
+      "emailError": null,
+      "placeId": "ChIJ__8_Ys80K4gRJkoIbAltaAs",
+      "needsReview": false,
+      "reviewReason": "Address looks like it belongs to this business, but the page doesn't mention its name.",
+      "emailSnippet": "✓ Beginners welcome ✓ Improve strength, focus, and confidence. Call us at (705) 759-8552 to register or email ssmikdkarate@gmail.com",
+      "sendAttempts": 0,
+      "maxAttempts": 5
+    },
     {
       "name": "Sunrise Studio",
       "category": "yoga studio",

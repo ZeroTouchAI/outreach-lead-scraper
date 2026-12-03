@@ -415,11 +415,13 @@
       "Markham, ON",
       "Richmond Hill, ON",
       "Newmarket, ON",
-      "Aurora, ON"
+      "Aurora, ON",
+      "Oshawa, ON",
+      "Whitby, ON"
     ],
-    "leadsFound": 4,
-    "leadsEnriched": 4,
-    "emailsFound": 0,
+    "leadsFound": 8,
+    "leadsEnriched": 8,
+    "emailsFound": 2,
     "hitRate": null,
     "verdict": null
   },

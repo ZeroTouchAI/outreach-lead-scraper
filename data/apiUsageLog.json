@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-03",
-      "category": "catering company",
-      "city": "York, Toronto, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-03",
-      "category": "catering company",
-      "city": "East York, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-04",
       "category": "catering company",
       "city": "Mississauga, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 0,
       "leadsFound": 0,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-03",
+      "category": "martial arts studio",
+      "city": "Oshawa, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 1
+    },
+    {
+      "date": "2026-12-03",
+      "category": "martial arts studio",
+      "city": "Whitby, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 1
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 4,
-      "serpApiCalls": 0
+      "placesApiCalls": 6,
+      "serpApiCalls": 4
     }
   }
 }
