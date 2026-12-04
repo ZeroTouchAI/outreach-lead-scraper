@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-03T17:04:41.104Z",
+  "lastUpdated": "2026-12-04T21:24:52.633Z",
   "current": {
     "category": "martial arts studio",
-    "cityIndex": 17,
+    "cityIndex": 19,
     "totalCities": 22,
-    "nextCity": "Ajax, ON"
+    "nextCity": "Oakville, ON"
   },
   "leaderboard": {
     "completed": [
@@ -163,31 +163,31 @@
     ],
     "active": {
       "category": "martial arts studio",
-      "leadsEnriched": 8,
+      "leadsEnriched": 9,
       "emailsFound": 2,
-      "hitRate": 0.25
+      "hitRate": 0.2222222222222222
     },
     "queuedCount": 8
   },
   "usage": {
     "today": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "martial arts studio",
-      "city": "Whitby, ON",
+      "city": "Pickering, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 1
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 6,
-      "serpApiCalls": 4
+      "placesApiCalls": 8,
+      "serpApiCalls": 5
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 41
+    "projectedMonthlySerpApiCalls": 39
   },
   "totals": {
-    "totalLeadsFound": 371,
+    "totalLeadsFound": 372,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -198,24 +198,6 @@
     "categoriesPending": 17
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-04",
-      "category": "catering company",
-      "city": "Mississauga, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-04",
-      "category": "catering company",
-      "city": "Brampton, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
     {
       "date": "2026-10-05",
       "category": "catering company",
@@ -1277,6 +1259,24 @@
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 1
+    },
+    {
+      "date": "2026-12-04",
+      "category": "martial arts studio",
+      "city": "Ajax, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-04",
+      "category": "martial arts studio",
+      "city": "Pickering, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
     }
   ],
   "reachedCompanies": [

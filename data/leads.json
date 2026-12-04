@@ -6021,5 +6021,21 @@
     "emailedAt": "2026-12-03T17:04:40.556Z",
     "resendId": "01a23cdd-8639-7160-b227-8c9ebcc4abf1",
     "sendAttempts": 1
+  },
+  {
+    "placeId": "ChIJr2XSW_ve1IkR0KLN0uav81c",
+    "name": "Counter Attack Krav Maga",
+    "address": "1755 Plummer St Unit 15, Pickering, ON L1W 3V2, Canada",
+    "phone": "+1 647-241-2698",
+    "category": "martial arts studio",
+    "searchLocation": "Pickering, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=6337602506554450640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-04T21:24:50.565Z",
+    "lastUpdatedAt": "2026-12-04T21:24:52.294Z"
   }
 ]
