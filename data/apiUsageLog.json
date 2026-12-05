@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-05",
-      "category": "catering company",
-      "city": "Caledon, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-05",
-      "category": "catering company",
-      "city": "Vaughan, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
-    {
       "date": "2026-10-06",
       "category": "catering company",
       "city": "Markham, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-05",
+      "category": "martial arts studio",
+      "city": "Oakville, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-05",
+      "category": "martial arts studio",
+      "city": "Burlington, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 8,
-      "serpApiCalls": 5
+      "placesApiCalls": 10,
+      "serpApiCalls": 8
     }
   }
 }

@@ -6037,5 +6037,53 @@
     "emailSource": null,
     "foundAt": "2026-12-04T21:24:50.565Z",
     "lastUpdatedAt": "2026-12-04T21:24:52.294Z"
+  },
+  {
+    "placeId": "ChIJjUQ32chcK4gRQySR54XhvE8",
+    "name": "Champions Martial Arts - Taekwondo",
+    "address": "1033 North Service Rd E, Oakville, ON L6H 1A6, Canada",
+    "phone": "+1 905-568-0826",
+    "category": "martial arts studio",
+    "searchLocation": "Oakville, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=5745715189849859139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-05T21:12:22.443Z",
+    "lastUpdatedAt": "2026-12-05T21:12:25.327Z"
+  },
+  {
+    "placeId": "ChIJB6GE2bdbK4gR1VK8yZwYN_w",
+    "name": "Classical Martial Arts & Personal Training Centre",
+    "address": "1541 Oakhill Dr, Oakville, ON L6J 1Y6, Canada",
+    "phone": "+1 365-996-2407",
+    "category": "martial arts studio",
+    "searchLocation": "Oakville, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=18174021882955453141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-05T21:12:22.443Z",
+    "lastUpdatedAt": "2026-12-05T21:12:27.411Z"
+  },
+  {
+    "placeId": "ChIJ48khUBZhK4gRAc_6fGwX0oQ",
+    "name": "Champions Martial Arts - Taekwondo",
+    "address": "5230 S Service Rd #204, Burlington, ON L7L 5K2, Canada",
+    "phone": "+1 905-568-0826",
+    "category": "martial arts studio",
+    "searchLocation": "Burlington, ON",
+    "primaryType": "sports_club",
+    "googleMapsUrl": "https://maps.google.com/?cid=9570737912836443905&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-05T21:12:22.939Z",
+    "lastUpdatedAt": "2026-12-05T21:12:29.431Z"
   }
 ]

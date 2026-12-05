@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-04T22:22:27.677Z",
+  "lastUpdated": "2026-12-05T21:12:29.771Z",
   "current": {
     "category": "martial arts studio",
-    "cityIndex": 19,
+    "cityIndex": 21,
     "totalCities": 22,
-    "nextCity": "Oakville, ON"
+    "nextCity": "Milton, ON"
   },
   "leaderboard": {
     "completed": [
@@ -163,31 +163,31 @@
     ],
     "active": {
       "category": "martial arts studio",
-      "leadsEnriched": 9,
+      "leadsEnriched": 12,
       "emailsFound": 2,
-      "hitRate": 0.2222222222222222
+      "hitRate": 0.16666666666666666
     },
     "queuedCount": 8
   },
   "usage": {
     "today": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "martial arts studio",
-      "city": "Pickering, ON",
+      "city": "Burlington, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 8,
-      "serpApiCalls": 5
+      "placesApiCalls": 10,
+      "serpApiCalls": 8
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 39
+    "projectedMonthlySerpApiCalls": 50
   },
   "totals": {
-    "totalLeadsFound": 372,
+    "totalLeadsFound": 375,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -198,24 +198,6 @@
     "categoriesPending": 17
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-05",
-      "category": "catering company",
-      "city": "Caledon, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-05",
-      "category": "catering company",
-      "city": "Vaughan, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
     {
       "date": "2026-10-06",
       "category": "catering company",
@@ -1273,6 +1255,24 @@
       "date": "2026-12-04",
       "category": "martial arts studio",
       "city": "Pickering, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-05",
+      "category": "martial arts studio",
+      "city": "Oakville, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-05",
+      "category": "martial arts studio",
+      "city": "Burlington, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
