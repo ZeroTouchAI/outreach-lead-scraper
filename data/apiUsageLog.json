@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-06",
-      "category": "catering company",
-      "city": "Markham, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-06",
-      "category": "catering company",
-      "city": "Richmond Hill, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-07",
       "category": "catering company",
       "city": "Newmarket, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-06",
+      "category": "martial arts studio",
+      "city": "Milton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-06",
+      "category": "martial arts studio",
+      "city": "Halton Hills, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 10,
-      "serpApiCalls": 8
+      "placesApiCalls": 12,
+      "serpApiCalls": 10
     }
   }
 }

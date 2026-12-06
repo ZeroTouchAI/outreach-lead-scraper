@@ -6085,5 +6085,37 @@
     "emailSource": null,
     "foundAt": "2026-12-05T21:12:22.939Z",
     "lastUpdatedAt": "2026-12-05T21:12:29.431Z"
+  },
+  {
+    "placeId": "ChIJmU7-RaxvK4gRHHex304R5tQ",
+    "name": "Chi Combat System Canada",
+    "address": "605 Santa Maria Blvd, Milton, ON L9T 6J5, Canada",
+    "phone": "+1 905-691-1299",
+    "category": "martial arts studio",
+    "searchLocation": "Milton, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=15340968211142244124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-06T21:09:04.942Z",
+    "lastUpdatedAt": "2026-12-06T21:09:06.845Z"
+  },
+  {
+    "placeId": "ChIJK-Bp7ctyK4gRzXf1wzjUJs0",
+    "name": "Rothwell's Martial Arts",
+    "address": "12 Lindsay Ct, Georgetown, ON L7G 4S4, Canada",
+    "phone": "+1 905-872-9687",
+    "category": "martial arts studio",
+    "searchLocation": "Halton Hills, ON",
+    "primaryType": "sports_school",
+    "googleMapsUrl": "https://maps.google.com/?cid=14782736167161133005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-06T21:09:05.433Z",
+    "lastUpdatedAt": "2026-12-06T21:09:08.108Z"
   }
 ]

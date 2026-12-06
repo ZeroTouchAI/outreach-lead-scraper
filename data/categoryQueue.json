@@ -398,9 +398,9 @@
   {
     "order": 12,
     "category": "martial arts studio",
-    "status": "active",
+    "status": "completed",
     "startedAt": "2026-11-24T22:57:10.962Z",
-    "completedAt": null,
+    "completedAt": "2026-12-06T21:09:08.448Z",
     "citiesCovered": [
       "Downtown Toronto, ON",
       "North York, ON",
@@ -421,19 +421,21 @@
       "Ajax, ON",
       "Pickering, ON",
       "Oakville, ON",
-      "Burlington, ON"
+      "Burlington, ON",
+      "Milton, ON",
+      "Halton Hills, ON"
     ],
-    "leadsFound": 12,
-    "leadsEnriched": 12,
+    "leadsFound": 14,
+    "leadsEnriched": 14,
     "emailsFound": 2,
-    "hitRate": null,
-    "verdict": null
+    "hitRate": 0.14285714285714285,
+    "verdict": "keep"
   },
   {
     "order": 13,
     "category": "pet grooming service",
-    "status": "queued",
-    "startedAt": null,
+    "status": "active",
+    "startedAt": "2026-12-06T21:09:08.448Z",
     "completedAt": null,
     "citiesCovered": [],
     "leadsFound": 0,

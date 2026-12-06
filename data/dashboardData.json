@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-05T22:11:52.997Z",
+  "lastUpdated": "2026-12-06T21:09:08.453Z",
   "current": {
-    "category": "martial arts studio",
-    "cityIndex": 21,
+    "category": "pet grooming service",
+    "cityIndex": 1,
     "totalCities": 22,
-    "nextCity": "Milton, ON"
+    "nextCity": "Downtown Toronto, ON"
   },
   "leaderboard": {
     "completed": [
@@ -97,6 +97,14 @@
         "sampleType": "full_cycle"
       },
       {
+        "category": "martial arts studio",
+        "leadsEnriched": 14,
+        "emailsFound": 2,
+        "hitRate": 0.14285714285714285,
+        "verdict": "keep",
+        "sampleType": "full_cycle"
+      },
+      {
         "category": "plumber",
         "leadsEnriched": 7,
         "emailsFound": 0,
@@ -162,60 +170,42 @@
       }
     ],
     "active": {
-      "category": "martial arts studio",
-      "leadsEnriched": 12,
-      "emailsFound": 2,
-      "hitRate": 0.16666666666666666
+      "category": "pet grooming service",
+      "leadsEnriched": 0,
+      "emailsFound": 0,
+      "hitRate": null
     },
-    "queuedCount": 8
+    "queuedCount": 7
   },
   "usage": {
     "today": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "category": "martial arts studio",
-      "city": "Burlington, ON",
+      "city": "Halton Hills, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 10,
-      "serpApiCalls": 8
+      "placesApiCalls": 12,
+      "serpApiCalls": 10
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 50
+    "projectedMonthlySerpApiCalls": 52
   },
   "totals": {
-    "totalLeadsFound": 375,
+    "totalLeadsFound": 377,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
     "totalCategories": 28,
-    "categoriesCompleted": 19,
-    "categoriesKept": 5,
+    "categoriesCompleted": 20,
+    "categoriesKept": 6,
     "categoriesRejected": 6,
-    "categoriesPending": 17
+    "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-06",
-      "category": "catering company",
-      "city": "Markham, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-06",
-      "category": "catering company",
-      "city": "Richmond Hill, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-07",
       "category": "catering company",
@@ -1273,6 +1263,24 @@
       "date": "2026-12-05",
       "category": "martial arts studio",
       "city": "Burlington, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-06",
+      "category": "martial arts studio",
+      "city": "Milton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-06",
+      "category": "martial arts studio",
+      "city": "Halton Hills, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
