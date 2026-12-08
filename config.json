@@ -1,10 +1,10 @@
 {
   "searchCategories": [
-    "martial arts studio"
+    "pet grooming service"
   ],
   "searchLocations": [
-    "Milton, ON",
-    "Halton Hills, ON"
+    "Downtown Toronto, ON",
+    "North York, ON"
   ],
   "maxResultsPerQuery": 20,
   "requireNoWebsite": true,

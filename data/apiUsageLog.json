@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-07",
-      "category": "catering company",
-      "city": "Newmarket, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-07",
-      "category": "catering company",
-      "city": "Aurora, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-08",
       "category": "catering company",
       "city": "Oshawa, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "Downtown Toronto, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "North York, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 12,
-      "serpApiCalls": 10
+      "placesApiCalls": 14,
+      "serpApiCalls": 13
     }
   }
 }

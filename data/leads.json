@@ -6117,5 +6117,53 @@
     "emailSource": null,
     "foundAt": "2026-12-06T21:09:05.433Z",
     "lastUpdatedAt": "2026-12-06T21:09:08.108Z"
+  },
+  {
+    "placeId": "ChIJ8Ym_ebU0K4gRXx-6laKessE",
+    "name": "K9 Spaw",
+    "address": "384 Yonge St, Unit 13 Aura Concourse Market - Concourse Level, Toronto, ON M5B 1S8, Canada",
+    "phone": "+1 647-961-7729",
+    "category": "pet grooming service",
+    "searchLocation": "Downtown Toronto, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=13957392616308481887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-08T02:51:10.034Z",
+    "lastUpdatedAt": "2026-12-08T02:51:12.499Z"
+  },
+  {
+    "placeId": "ChIJ76tbqW_L1IkRZLWg22tK1bs",
+    "name": "Shannon's Place",
+    "address": "20 Albert Franck Pl, Toronto, ON M5A 4B4, Canada",
+    "phone": "+1 647-267-5271",
+    "category": "pet grooming service",
+    "searchLocation": "Downtown Toronto, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=13534806082238592356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-08T02:51:10.034Z",
+    "lastUpdatedAt": "2026-12-08T02:51:14.228Z"
+  },
+  {
+    "placeId": "ChIJ4V_gQgwyK4gRm5dq3HpI6AQ",
+    "name": "Doggie Do's",
+    "address": "120 Willowdale Ave Unit C, North York, ON M2N 4Y2, Canada",
+    "phone": "+1 647-351-2273",
+    "category": "pet grooming service",
+    "searchLocation": "North York, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=353612263269767067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-08T02:51:10.593Z",
+    "lastUpdatedAt": "2026-12-08T02:51:16.116Z"
   }
 ]

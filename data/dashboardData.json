@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-06T22:16:22.203Z",
+  "lastUpdated": "2026-12-08T02:51:16.448Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 1,
+    "cityIndex": 3,
     "totalCities": 22,
-    "nextCity": "Downtown Toronto, ON"
+    "nextCity": "Scarborough, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,31 +171,31 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 0,
+      "leadsEnriched": 3,
       "emailsFound": 0,
-      "hitRate": null
+      "hitRate": 0
     },
     "queuedCount": 7
   },
   "usage": {
     "today": {
-      "date": "2026-12-06",
-      "category": "martial arts studio",
-      "city": "Halton Hills, ON",
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "North York, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 12,
-      "serpApiCalls": 10
+      "placesApiCalls": 14,
+      "serpApiCalls": 13
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 52
+    "projectedMonthlySerpApiCalls": 50
   },
   "totals": {
-    "totalLeadsFound": 377,
+    "totalLeadsFound": 380,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-07",
-      "category": "catering company",
-      "city": "Newmarket, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-07",
-      "category": "catering company",
-      "city": "Aurora, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-08",
       "category": "catering company",
@@ -1281,6 +1263,24 @@
       "date": "2026-12-06",
       "category": "martial arts studio",
       "city": "Halton Hills, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "Downtown Toronto, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "North York, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
