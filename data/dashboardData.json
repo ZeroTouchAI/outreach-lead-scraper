@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-08T04:03:13.329Z",
+  "lastUpdated": "2026-12-08T23:58:02.483Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 3,
+    "cityIndex": 5,
     "totalCities": 22,
-    "nextCity": "Scarborough, ON"
+    "nextCity": "York, Toronto, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 3,
+      "leadsEnriched": 8,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -181,21 +181,21 @@
     "today": {
       "date": "2026-12-08",
       "category": "pet grooming service",
-      "city": "North York, ON",
+      "city": "Etobicoke, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 14,
-      "serpApiCalls": 13
+      "placesApiCalls": 16,
+      "serpApiCalls": 18
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 50
+    "projectedMonthlySerpApiCalls": 70
   },
   "totals": {
-    "totalLeadsFound": 380,
+    "totalLeadsFound": 385,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-08",
-      "category": "catering company",
-      "city": "Oshawa, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-08",
-      "category": "catering company",
-      "city": "Whitby, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-09",
       "category": "catering company",
@@ -1284,6 +1266,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 1,
       "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "Scarborough, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-08",
+      "category": "pet grooming service",
+      "city": "Etobicoke, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
       "emailsFound": 0
     }
   ],
