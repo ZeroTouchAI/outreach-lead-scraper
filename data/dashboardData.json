@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T23:58:02.483Z",
+  "lastUpdated": "2026-12-09T01:11:48.252Z",
   "current": {
     "category": "pet grooming service",
     "cityIndex": 5,
@@ -192,7 +192,7 @@
       "serpApiCalls": 18
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 70
+    "projectedMonthlySerpApiCalls": 62
   },
   "totals": {
     "totalLeadsFound": 385,
