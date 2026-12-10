@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-09T01:11:48.252Z",
+  "lastUpdated": "2026-12-10T03:59:06.359Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 5,
+    "cityIndex": 7,
     "totalCities": 22,
-    "nextCity": "York, Toronto, ON"
+    "nextCity": "Mississauga, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 8,
+      "leadsEnriched": 11,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -179,23 +179,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "category": "pet grooming service",
-      "city": "Etobicoke, ON",
+      "city": "East York, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 16,
-      "serpApiCalls": 18
+      "placesApiCalls": 18,
+      "serpApiCalls": 21
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 62
+    "projectedMonthlySerpApiCalls": 65
   },
   "totals": {
-    "totalLeadsFound": 385,
+    "totalLeadsFound": 388,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-09",
-      "category": "catering company",
-      "city": "Ajax, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 5,
-      "leadsFound": 5,
-      "emailsFound": 1
-    },
-    {
-      "date": "2026-10-09",
-      "category": "catering company",
-      "city": "Pickering, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
     {
       "date": "2026-10-10",
       "category": "catering company",
@@ -1281,6 +1263,24 @@
       "date": "2026-12-08",
       "category": "pet grooming service",
       "city": "Etobicoke, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-10",
+      "category": "pet grooming service",
+      "city": "York, Toronto, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-10",
+      "category": "pet grooming service",
+      "city": "East York, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,

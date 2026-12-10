@@ -6245,5 +6245,53 @@
     "emailSource": null,
     "foundAt": "2026-12-08T23:57:52.959Z",
     "lastUpdatedAt": "2026-12-08T23:58:02.143Z"
+  },
+  {
+    "placeId": "ChIJXd2UxC8zK4gRW8OPbpYWPCo",
+    "name": "Mt Pleasant Pet Grooming",
+    "address": "414 Moore Ave, East York, ON M4G 1C8, Canada",
+    "phone": "+1 416-483-5194",
+    "category": "pet grooming service",
+    "searchLocation": "East York, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=3043332283551433563&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-10T03:59:00.777Z",
+    "lastUpdatedAt": "2026-12-10T03:59:03.224Z"
+  },
+  {
+    "placeId": "ChIJO9b2BFzM1IkR4xdU7RNtzfs",
+    "name": "Velvet Paws",
+    "address": "390 Plains Rd, East York, ON M4J 2R3, Canada",
+    "phone": "+1 416-421-4145",
+    "category": "pet grooming service",
+    "searchLocation": "East York, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=18144278406099113955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-10T03:59:00.777Z",
+    "lastUpdatedAt": "2026-12-10T03:59:04.533Z"
+  },
+  {
+    "placeId": "ChIJPe1_by3L1IkRkGlLF0hx8rY",
+    "name": "Kiss The Paws",
+    "address": "717 Queen St E Unit# 100A, Toronto, ON M4M 1H1, Canada",
+    "phone": "+1 647-667-9810",
+    "category": "pet grooming service",
+    "searchLocation": "East York, ON",
+    "primaryType": "pet_care",
+    "googleMapsUrl": "https://maps.google.com/?cid=13182723613709265296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-10T03:59:00.777Z",
+    "lastUpdatedAt": "2026-12-10T03:59:06.017Z"
   }
 ]

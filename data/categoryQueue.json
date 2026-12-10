@@ -441,10 +441,12 @@
       "Downtown Toronto, ON",
       "North York, ON",
       "Scarborough, ON",
-      "Etobicoke, ON"
+      "Etobicoke, ON",
+      "York, Toronto, ON",
+      "East York, ON"
     ],
-    "leadsFound": 8,
-    "leadsEnriched": 8,
+    "leadsFound": 11,
+    "leadsEnriched": 11,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null
