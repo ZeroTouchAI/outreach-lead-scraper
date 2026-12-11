@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-10",
-      "category": "catering company",
-      "city": "Oakville, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 1
-    },
-    {
-      "date": "2026-10-10",
-      "category": "catering company",
-      "city": "Burlington, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
-    {
       "date": "2026-10-11",
       "category": "catering company",
       "city": "Milton, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-11",
+      "category": "pet grooming service",
+      "city": "Mississauga, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-11",
+      "category": "pet grooming service",
+      "city": "Brampton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 18,
-      "serpApiCalls": 21
+      "placesApiCalls": 20,
+      "serpApiCalls": 27
     }
   }
 }

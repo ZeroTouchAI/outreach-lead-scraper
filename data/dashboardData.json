@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-10T05:32:55.594Z",
+  "lastUpdated": "2026-12-11T06:27:54.769Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 7,
+    "cityIndex": 9,
     "totalCities": 22,
-    "nextCity": "Mississauga, ON"
+    "nextCity": "Caledon, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 11,
+      "leadsEnriched": 17,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -179,23 +179,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "pet grooming service",
-      "city": "East York, ON",
+      "city": "Brampton, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 18,
-      "serpApiCalls": 21
+      "placesApiCalls": 20,
+      "serpApiCalls": 27
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 65
+    "projectedMonthlySerpApiCalls": 76
   },
   "totals": {
-    "totalLeadsFound": 388,
+    "totalLeadsFound": 394,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-10",
-      "category": "catering company",
-      "city": "Oakville, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 1
-    },
-    {
-      "date": "2026-10-10",
-      "category": "catering company",
-      "city": "Burlington, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 1
-    },
     {
       "date": "2026-10-11",
       "category": "catering company",
@@ -1281,6 +1263,24 @@
       "date": "2026-12-10",
       "category": "pet grooming service",
       "city": "East York, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-11",
+      "category": "pet grooming service",
+      "city": "Mississauga, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-11",
+      "category": "pet grooming service",
+      "city": "Brampton, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
