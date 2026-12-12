@@ -445,10 +445,12 @@
       "York, Toronto, ON",
       "East York, ON",
       "Mississauga, ON",
-      "Brampton, ON"
+      "Brampton, ON",
+      "Caledon, ON",
+      "Vaughan, ON"
     ],
-    "leadsFound": 17,
-    "leadsEnriched": 17,
+    "leadsFound": 22,
+    "leadsEnriched": 22,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null

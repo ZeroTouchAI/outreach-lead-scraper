@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-11T07:29:22.277Z",
+  "lastUpdated": "2026-12-12T06:25:15.204Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 9,
+    "cityIndex": 11,
     "totalCities": 22,
-    "nextCity": "Caledon, ON"
+    "nextCity": "Markham, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 17,
+      "leadsEnriched": 22,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -179,23 +179,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "category": "pet grooming service",
-      "city": "Brampton, ON",
+      "city": "Vaughan, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 20,
-      "serpApiCalls": 27
+      "placesApiCalls": 22,
+      "serpApiCalls": 32
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 76
+    "projectedMonthlySerpApiCalls": 83
   },
   "totals": {
-    "totalLeadsFound": 394,
+    "totalLeadsFound": 399,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-11",
-      "category": "catering company",
-      "city": "Milton, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-11",
-      "category": "catering company",
-      "city": "Halton Hills, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-12",
       "category": "bridal shop",
@@ -1284,6 +1266,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-12",
+      "category": "pet grooming service",
+      "city": "Caledon, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 4,
+      "leadsFound": 4,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-12",
+      "category": "pet grooming service",
+      "city": "Vaughan, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
       "emailsFound": 0
     }
   ],
