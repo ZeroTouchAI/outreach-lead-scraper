@@ -447,10 +447,12 @@
       "Mississauga, ON",
       "Brampton, ON",
       "Caledon, ON",
-      "Vaughan, ON"
+      "Vaughan, ON",
+      "Markham, ON",
+      "Richmond Hill, ON"
     ],
-    "leadsFound": 22,
-    "leadsEnriched": 22,
+    "leadsFound": 29,
+    "leadsEnriched": 29,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null
