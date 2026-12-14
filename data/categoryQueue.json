@@ -449,10 +449,12 @@
       "Caledon, ON",
       "Vaughan, ON",
       "Markham, ON",
-      "Richmond Hill, ON"
+      "Richmond Hill, ON",
+      "Newmarket, ON",
+      "Aurora, ON"
     ],
-    "leadsFound": 29,
-    "leadsEnriched": 29,
+    "leadsFound": 33,
+    "leadsEnriched": 33,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null
