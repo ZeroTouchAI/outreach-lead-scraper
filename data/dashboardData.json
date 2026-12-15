@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-14T05:28:14.764Z",
+  "lastUpdated": "2026-12-15T10:40:28.009Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 15,
+    "cityIndex": 17,
     "totalCities": 22,
-    "nextCity": "Oshawa, ON"
+    "nextCity": "Ajax, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 33,
+      "leadsEnriched": 42,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -179,23 +179,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "pet grooming service",
-      "city": "Aurora, ON",
+      "city": "Whitby, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 26,
-      "serpApiCalls": 43
+      "placesApiCalls": 28,
+      "serpApiCalls": 52
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 95
+    "projectedMonthlySerpApiCalls": 107
   },
   "totals": {
-    "totalLeadsFound": 410,
+    "totalLeadsFound": 419,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -207,24 +207,6 @@
   },
   "dailyHistory": [
     {
-      "date": "2026-10-14",
-      "category": "bridal shop",
-      "city": "York, Toronto, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-14",
-      "category": "bridal shop",
-      "city": "East York, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-15",
       "category": "bridal shop",
       "city": "Mississauga, ON",
@@ -1284,6 +1266,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 2,
       "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-15",
+      "category": "pet grooming service",
+      "city": "Oshawa, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 6,
+      "leadsFound": 6,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-15",
+      "category": "pet grooming service",
+      "city": "Whitby, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
       "emailsFound": 0
     }
   ],
