@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T21:35:27.826Z",
+  "lastUpdated": "2026-12-16T22:31:00.131Z",
   "current": {
     "category": "pet grooming service",
     "cityIndex": 21,
@@ -197,7 +197,7 @@
   "totals": {
     "totalLeadsFound": 431,
     "totalEmailsFound": 16,
-    "totalEmailsSent": 15,
+    "totalEmailsSent": 16,
     "totalNeedsReview": 0,
     "totalCategories": 28,
     "categoriesCompleted": 20,
@@ -1296,17 +1296,17 @@
       "emailSource": "https://barkingbrew.ca/contact/",
       "phone": "+1 905-335-7036",
       "foundAt": "2026-12-16T21:35:16.227Z",
-      "sent": false,
+      "sent": true,
       "sendFailed": false,
       "skipped": false,
-      "emailedAt": null,
+      "emailedAt": "2026-12-16T22:30:59.596Z",
       "failedAt": null,
       "emailError": null,
       "placeId": "ChIJd2z9LDZhK4gREgkQW7hBlcQ",
       "needsReview": false,
       "reviewReason": "Business name appears with this address, but the address doesn't match the business name -- could be a parent company or a directory.",
       "emailSnippet": "Otis & Allen Healthy Pet Foods. 2500 Appleby Line, Burlington, ON L7L 0A2, Canada ... Contact. Location: Thornbury, Ontario Email: info@barkingbrew.ca.",
-      "sendAttempts": 0,
+      "sendAttempts": 1,
       "maxAttempts": 5
     },
     {

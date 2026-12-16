@@ -6944,14 +6944,17 @@
     "primaryType": "pet_store",
     "googleMapsUrl": "https://maps.google.com/?cid=14165300463021328658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hasWebsite": false,
-    "status": "enriched",
+    "status": "emailed",
     "email": "info@barkingbrew.ca",
     "emailSource": "https://barkingbrew.ca/contact/",
     "foundAt": "2026-12-16T21:35:16.227Z",
     "lastUpdatedAt": "2026-12-16T21:35:23.926Z",
     "emailConfidence": "review",
     "emailReviewReason": "Business name appears with this address, but the address doesn't match the business name -- could be a parent company or a directory.",
-    "emailSnippet": "Otis & Allen Healthy Pet Foods. 2500 Appleby Line, Burlington, ON L7L 0A2, Canada ... Contact. Location: Thornbury, Ontario Email: info@barkingbrew.ca."
+    "emailSnippet": "Otis & Allen Healthy Pet Foods. 2500 Appleby Line, Burlington, ON L7L 0A2, Canada ... Contact. Location: Thornbury, Ontario Email: info@barkingbrew.ca.",
+    "emailedAt": "2026-12-16T22:30:59.596Z",
+    "resendId": "01a280fa-f2f0-7dbd-bc0a-aa25ba71f913",
+    "sendAttempts": 1
   },
   {
     "placeId": "ChIJ1UsG-klhK4gRxlj4D-QsYno",
