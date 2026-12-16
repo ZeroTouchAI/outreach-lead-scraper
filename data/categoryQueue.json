@@ -455,11 +455,13 @@
       "Oshawa, ON",
       "Whitby, ON",
       "Ajax, ON",
-      "Pickering, ON"
+      "Pickering, ON",
+      "Oakville, ON",
+      "Burlington, ON"
     ],
-    "leadsFound": 49,
-    "leadsEnriched": 49,
-    "emailsFound": 0,
+    "leadsFound": 54,
+    "leadsEnriched": 54,
+    "emailsFound": 1,
     "hitRate": null,
     "verdict": null
   },

@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-16T07:17:39.197Z",
+  "lastUpdated": "2026-12-16T21:35:27.826Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 19,
+    "cityIndex": 21,
     "totalCities": 22,
-    "nextCity": "Oakville, ON"
+    "nextCity": "Milton, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,9 +171,9 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 49,
-      "emailsFound": 0,
-      "hitRate": 0
+      "leadsEnriched": 54,
+      "emailsFound": 1,
+      "hitRate": 0.018518518518518517
     },
     "queuedCount": 7
   },
@@ -181,22 +181,22 @@
     "today": {
       "date": "2026-12-16",
       "category": "pet grooming service",
-      "city": "Pickering, ON",
+      "city": "Burlington, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 3,
-      "leadsFound": 3,
-      "emailsFound": 0
+      "serpApiCalls": 5,
+      "leadsFound": 5,
+      "emailsFound": 1
     },
     "thisMonth": {
-      "placesApiCalls": 30,
-      "serpApiCalls": 59
+      "placesApiCalls": 32,
+      "serpApiCalls": 64
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 114
+    "projectedMonthlySerpApiCalls": 124
   },
   "totals": {
-    "totalLeadsFound": 426,
-    "totalEmailsFound": 15,
+    "totalLeadsFound": 431,
+    "totalEmailsFound": 16,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
     "totalCategories": 28,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-16",
-      "category": "bridal shop",
-      "city": "Caledon, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-16",
-      "category": "bridal shop",
-      "city": "Vaughan, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-17",
       "category": "bridal shop",
@@ -1285,9 +1267,48 @@
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Oakville, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Burlington, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 5,
+      "leadsFound": 5,
+      "emailsFound": 1
     }
   ],
   "reachedCompanies": [
+    {
+      "name": "Otis & Allen",
+      "category": "pet grooming service",
+      "location": "Burlington, ON",
+      "email": "info@barkingbrew.ca",
+      "emailSource": "https://barkingbrew.ca/contact/",
+      "phone": "+1 905-335-7036",
+      "foundAt": "2026-12-16T21:35:16.227Z",
+      "sent": false,
+      "sendFailed": false,
+      "skipped": false,
+      "emailedAt": null,
+      "failedAt": null,
+      "emailError": null,
+      "placeId": "ChIJd2z9LDZhK4gREgkQW7hBlcQ",
+      "needsReview": false,
+      "reviewReason": "Business name appears with this address, but the address doesn't match the business name -- could be a parent company or a directory.",
+      "emailSnippet": "Otis & Allen Healthy Pet Foods. 2500 Appleby Line, Burlington, ON L7L 0A2, Canada ... Contact. Location: Thornbury, Ontario Email: info@barkingbrew.ca.",
+      "sendAttempts": 0,
+      "maxAttempts": 5
+    },
     {
       "name": "Master Rim's Tae Kwon Do - School of Martial Arts",
       "category": "martial arts studio",
