@@ -453,10 +453,12 @@
       "Newmarket, ON",
       "Aurora, ON",
       "Oshawa, ON",
-      "Whitby, ON"
+      "Whitby, ON",
+      "Ajax, ON",
+      "Pickering, ON"
     ],
-    "leadsFound": 42,
-    "leadsEnriched": 42,
+    "leadsFound": 49,
+    "leadsEnriched": 49,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null

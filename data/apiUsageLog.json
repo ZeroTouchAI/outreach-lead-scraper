@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-15",
-      "category": "bridal shop",
-      "city": "Mississauga, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-15",
-      "category": "bridal shop",
-      "city": "Brampton, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-16",
       "category": "bridal shop",
       "city": "Caledon, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Ajax, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 4,
+      "leadsFound": 4,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Pickering, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,8 +1103,8 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 28,
-      "serpApiCalls": 52
+      "placesApiCalls": 30,
+      "serpApiCalls": 59
     }
   }
 }

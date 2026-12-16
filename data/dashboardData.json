@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-15T11:52:46.182Z",
+  "lastUpdated": "2026-12-16T06:24:13.151Z",
   "current": {
     "category": "pet grooming service",
-    "cityIndex": 17,
+    "cityIndex": 19,
     "totalCities": 22,
-    "nextCity": "Ajax, ON"
+    "nextCity": "Oakville, ON"
   },
   "leaderboard": {
     "completed": [
@@ -171,7 +171,7 @@
     ],
     "active": {
       "category": "pet grooming service",
-      "leadsEnriched": 42,
+      "leadsEnriched": 49,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -179,23 +179,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "category": "pet grooming service",
-      "city": "Whitby, ON",
+      "city": "Pickering, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 28,
-      "serpApiCalls": 52
+      "placesApiCalls": 30,
+      "serpApiCalls": 59
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 107
+    "projectedMonthlySerpApiCalls": 114
   },
   "totals": {
-    "totalLeadsFound": 419,
+    "totalLeadsFound": 426,
     "totalEmailsFound": 15,
     "totalEmailsSent": 15,
     "totalNeedsReview": 0,
@@ -206,24 +206,6 @@
     "categoriesPending": 16
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-15",
-      "category": "bridal shop",
-      "city": "Mississauga, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-15",
-      "category": "bridal shop",
-      "city": "Brampton, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-16",
       "category": "bridal shop",
@@ -1281,6 +1263,24 @@
       "date": "2026-12-15",
       "category": "pet grooming service",
       "city": "Whitby, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 3,
+      "leadsFound": 3,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Ajax, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 4,
+      "leadsFound": 4,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-16",
+      "category": "pet grooming service",
+      "city": "Pickering, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 3,
       "leadsFound": 3,
