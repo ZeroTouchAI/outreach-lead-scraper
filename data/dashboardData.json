@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-16T22:31:00.131Z",
+  "lastUpdated": "2026-12-17T18:16:25.703Z",
   "current": {
-    "category": "pet grooming service",
-    "cityIndex": 21,
+    "category": "chiropractor",
+    "cityIndex": 1,
     "totalCities": 22,
-    "nextCity": "Milton, ON"
+    "nextCity": "Downtown Toronto, ON"
   },
   "leaderboard": {
     "completed": [
@@ -105,6 +105,14 @@
         "sampleType": "full_cycle"
       },
       {
+        "category": "pet grooming service",
+        "leadsEnriched": 58,
+        "emailsFound": 1,
+        "hitRate": 0.017241379310344827,
+        "verdict": "keep",
+        "sampleType": "full_cycle"
+      },
+      {
         "category": "plumber",
         "leadsEnriched": 7,
         "emailsFound": 0,
@@ -170,60 +178,42 @@
       }
     ],
     "active": {
-      "category": "pet grooming service",
-      "leadsEnriched": 54,
-      "emailsFound": 1,
-      "hitRate": 0.018518518518518517
+      "category": "chiropractor",
+      "leadsEnriched": 0,
+      "emailsFound": 0,
+      "hitRate": null
     },
-    "queuedCount": 7
+    "queuedCount": 6
   },
   "usage": {
     "today": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "category": "pet grooming service",
-      "city": "Burlington, ON",
+      "city": "Halton Hills, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 5,
-      "leadsFound": 5,
-      "emailsFound": 1
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 32,
-      "serpApiCalls": 64
+      "placesApiCalls": 34,
+      "serpApiCalls": 68
     },
     "serpApiFreeTierLimit": 250,
     "projectedMonthlySerpApiCalls": 124
   },
   "totals": {
-    "totalLeadsFound": 431,
+    "totalLeadsFound": 435,
     "totalEmailsFound": 16,
     "totalEmailsSent": 16,
     "totalNeedsReview": 0,
     "totalCategories": 28,
-    "categoriesCompleted": 20,
-    "categoriesKept": 6,
+    "categoriesCompleted": 21,
+    "categoriesKept": 7,
     "categoriesRejected": 6,
-    "categoriesPending": 16
+    "categoriesPending": 15
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-17",
-      "category": "bridal shop",
-      "city": "Markham, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-17",
-      "category": "bridal shop",
-      "city": "Richmond Hill, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-18",
       "category": "bridal shop",
@@ -1285,6 +1275,24 @@
       "serpApiCalls": 5,
       "leadsFound": 5,
       "emailsFound": 1
+    },
+    {
+      "date": "2026-12-17",
+      "category": "pet grooming service",
+      "city": "Milton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-17",
+      "category": "pet grooming service",
+      "city": "Halton Hills, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
+      "emailsFound": 0
     }
   ],
   "reachedCompanies": [

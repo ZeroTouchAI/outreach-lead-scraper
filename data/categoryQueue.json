@@ -434,9 +434,9 @@
   {
     "order": 13,
     "category": "pet grooming service",
-    "status": "active",
+    "status": "completed",
     "startedAt": "2026-12-06T21:09:08.448Z",
-    "completedAt": null,
+    "completedAt": "2026-12-17T18:16:25.699Z",
     "citiesCovered": [
       "Downtown Toronto, ON",
       "North York, ON",
@@ -457,19 +457,21 @@
       "Ajax, ON",
       "Pickering, ON",
       "Oakville, ON",
-      "Burlington, ON"
+      "Burlington, ON",
+      "Milton, ON",
+      "Halton Hills, ON"
     ],
-    "leadsFound": 54,
-    "leadsEnriched": 54,
+    "leadsFound": 58,
+    "leadsEnriched": 58,
     "emailsFound": 1,
-    "hitRate": null,
-    "verdict": null
+    "hitRate": 0.017241379310344827,
+    "verdict": "keep"
   },
   {
     "order": 14,
     "category": "chiropractor",
-    "status": "queued",
-    "startedAt": null,
+    "status": "active",
+    "startedAt": "2026-12-17T18:16:25.699Z",
     "completedAt": null,
     "citiesCovered": [],
     "leadsFound": 0,
