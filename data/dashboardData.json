@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-17T19:34:18.994Z",
+  "lastUpdated": "2026-12-18T18:00:23.506Z",
   "current": {
     "category": "chiropractor",
-    "cityIndex": 1,
+    "cityIndex": 3,
     "totalCities": 22,
-    "nextCity": "Downtown Toronto, ON"
+    "nextCity": "Scarborough, ON"
   },
   "leaderboard": {
     "completed": [
@@ -179,31 +179,31 @@
     ],
     "active": {
       "category": "chiropractor",
-      "leadsEnriched": 0,
+      "leadsEnriched": 1,
       "emailsFound": 0,
-      "hitRate": null
+      "hitRate": 0
     },
     "queuedCount": 6
   },
   "usage": {
     "today": {
-      "date": "2026-12-17",
-      "category": "pet grooming service",
-      "city": "Halton Hills, ON",
+      "date": "2026-12-18",
+      "category": "chiropractor",
+      "city": "North York, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 34,
-      "serpApiCalls": 68
+      "placesApiCalls": 36,
+      "serpApiCalls": 69
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 124
+    "projectedMonthlySerpApiCalls": 119
   },
   "totals": {
-    "totalLeadsFound": 435,
+    "totalLeadsFound": 436,
     "totalEmailsFound": 16,
     "totalEmailsSent": 16,
     "totalNeedsReview": 0,
@@ -214,24 +214,6 @@
     "categoriesPending": 15
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-18",
-      "category": "bridal shop",
-      "city": "Newmarket, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-18",
-      "category": "bridal shop",
-      "city": "Aurora, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-19",
       "category": "bridal shop",
@@ -1292,6 +1274,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 2,
       "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-18",
+      "category": "chiropractor",
+      "city": "Downtown Toronto, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-18",
+      "category": "chiropractor",
+      "city": "North York, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
       "emailsFound": 0
     }
   ],

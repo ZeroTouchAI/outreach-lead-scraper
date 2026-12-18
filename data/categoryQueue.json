@@ -473,9 +473,12 @@
     "status": "active",
     "startedAt": "2026-12-17T18:16:25.699Z",
     "completedAt": null,
-    "citiesCovered": [],
-    "leadsFound": 0,
-    "leadsEnriched": 0,
+    "citiesCovered": [
+      "Downtown Toronto, ON",
+      "North York, ON"
+    ],
+    "leadsFound": 1,
+    "leadsEnriched": 1,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null

@@ -7051,5 +7051,21 @@
     "emailSource": null,
     "foundAt": "2026-12-17T18:16:15.708Z",
     "lastUpdatedAt": "2026-12-17T18:16:25.364Z"
+  },
+  {
+    "placeId": "ChIJ7z8w3A81K4gRLVB-Pc1Wsms",
+    "name": "Chiropractic - Downtown Toronto",
+    "address": "39 Lower Simcoe St, Toronto, ON M5J 3A9, Canada",
+    "phone": "+1 416-504-0628",
+    "category": "chiropractor",
+    "searchLocation": "Downtown Toronto, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=7760360547412758573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-18T18:00:21.050Z",
+    "lastUpdatedAt": "2026-12-18T18:00:23.172Z"
   }
 ]
