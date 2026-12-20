@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T19:00:50.333Z",
+  "lastUpdated": "2026-12-20T17:38:59.080Z",
   "current": {
     "category": "chiropractor",
-    "cityIndex": 5,
+    "cityIndex": 7,
     "totalCities": 22,
-    "nextCity": "York, Toronto, ON"
+    "nextCity": "Mississauga, ON"
   },
   "leaderboard": {
     "completed": [
@@ -179,7 +179,7 @@
     ],
     "active": {
       "category": "chiropractor",
-      "leadsEnriched": 1,
+      "leadsEnriched": 3,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -187,23 +187,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "category": "chiropractor",
-      "city": "Etobicoke, ON",
+      "city": "East York, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 38,
-      "serpApiCalls": 69
+      "placesApiCalls": 40,
+      "serpApiCalls": 71
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 113
+    "projectedMonthlySerpApiCalls": 110
   },
   "totals": {
-    "totalLeadsFound": 436,
+    "totalLeadsFound": 438,
     "totalEmailsFound": 16,
     "totalEmailsSent": 16,
     "totalNeedsReview": 0,
@@ -214,24 +214,6 @@
     "categoriesPending": 15
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-20",
-      "category": "bridal shop",
-      "city": "Ajax, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-20",
-      "category": "bridal shop",
-      "city": "Pickering, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-21",
       "category": "bridal shop",
@@ -1292,6 +1274,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 0,
       "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-20",
+      "category": "chiropractor",
+      "city": "York, Toronto, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-20",
+      "category": "chiropractor",
+      "city": "East York, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 2,
+      "leadsFound": 2,
       "emailsFound": 0
     }
   ],

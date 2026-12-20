@@ -7067,5 +7067,37 @@
     "emailSource": null,
     "foundAt": "2026-12-18T18:00:21.050Z",
     "lastUpdatedAt": "2026-12-18T18:00:23.172Z"
+  },
+  {
+    "placeId": "ChIJiyXE-VvM1IkRa3-vt6sH2KI",
+    "name": "Coxwell Chiropractic Centre",
+    "address": "1004 Coxwell Ave, East York, ON M4C 3G5, Canada",
+    "phone": "+1 416-423-2289",
+    "category": "chiropractor",
+    "searchLocation": "East York, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=11734137263216361323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-20T17:38:43.217Z",
+    "lastUpdatedAt": "2026-12-20T17:38:44.783Z"
+  },
+  {
+    "placeId": "ChIJq6qqY9I0K4gRb_38uSOTnB0",
+    "name": "Edman Chiropractic",
+    "address": "52 Queensdale Ave, East York, ON M4J 1X9, Canada",
+    "phone": "+1 416-995-1586",
+    "category": "chiropractor",
+    "searchLocation": "East York, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=2133742105120275823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-20T17:38:43.218Z",
+    "lastUpdatedAt": "2026-12-20T17:38:58.746Z"
   }
 ]
