@@ -1,24 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-10-21",
-      "category": "bridal shop",
-      "city": "Oakville, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-21",
-      "category": "bridal shop",
-      "city": "Burlington, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 1,
-      "leadsFound": 1,
-      "emailsFound": 0
-    },
-    {
       "date": "2026-10-22",
       "category": "bridal shop",
       "city": "Milton, ON",
@@ -1079,6 +1061,24 @@
       "serpApiCalls": 2,
       "leadsFound": 2,
       "emailsFound": 0
+    },
+    {
+      "date": "2026-12-21",
+      "category": "chiropractor",
+      "city": "Mississauga, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-21",
+      "category": "chiropractor",
+      "city": "Brampton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
     }
   ],
   "monthlyTotals": {
@@ -1103,7 +1103,7 @@
       "serpApiCalls": 34
     },
     "2026-12": {
-      "placesApiCalls": 40,
+      "placesApiCalls": 42,
       "serpApiCalls": 71
     }
   }
