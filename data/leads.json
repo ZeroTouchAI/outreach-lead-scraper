@@ -7099,5 +7099,21 @@
     "emailSource": null,
     "foundAt": "2026-12-20T17:38:43.218Z",
     "lastUpdatedAt": "2026-12-20T17:38:58.746Z"
+  },
+  {
+    "placeId": "ChIJVWAy4joEK4gRSzWmToPAI2I",
+    "name": "Caledon Hills Chiropractic & Wellness Centre",
+    "address": "1 Elizabeth St, Caledon Village, ON L7K 0W7, Canada",
+    "phone": "+1 519-927-9545",
+    "category": "chiropractor",
+    "searchLocation": "Caledon, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=7071707510094574923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-22T19:50:52.705Z",
+    "lastUpdatedAt": "2026-12-22T19:50:54.235Z"
   }
 ]

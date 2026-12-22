@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-21T22:25:20.250Z",
+  "lastUpdated": "2026-12-22T19:50:54.576Z",
   "current": {
     "category": "chiropractor",
-    "cityIndex": 9,
+    "cityIndex": 11,
     "totalCities": 22,
-    "nextCity": "Caledon, ON"
+    "nextCity": "Markham, ON"
   },
   "leaderboard": {
     "completed": [
@@ -179,7 +179,7 @@
     ],
     "active": {
       "category": "chiropractor",
-      "leadsEnriched": 3,
+      "leadsEnriched": 4,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -187,23 +187,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "chiropractor",
-      "city": "Brampton, ON",
+      "city": "Vaughan, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 0,
       "leadsFound": 0,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 42,
-      "serpApiCalls": 71
+      "placesApiCalls": 44,
+      "serpApiCalls": 72
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 105
+    "projectedMonthlySerpApiCalls": 101
   },
   "totals": {
-    "totalLeadsFound": 438,
+    "totalLeadsFound": 439,
     "totalEmailsFound": 16,
     "totalEmailsSent": 16,
     "totalNeedsReview": 0,
@@ -214,24 +214,6 @@
     "categoriesPending": 15
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-22",
-      "category": "bridal shop",
-      "city": "Milton, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-22",
-      "category": "bridal shop",
-      "city": "Halton Hills, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-23",
       "category": "tattoo shop",
@@ -1289,6 +1271,24 @@
       "date": "2026-12-21",
       "category": "chiropractor",
       "city": "Brampton, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 0,
+      "leadsFound": 0,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-22",
+      "category": "chiropractor",
+      "city": "Caledon, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-22",
+      "category": "chiropractor",
+      "city": "Vaughan, ON",
       "placesApiCalls": 1,
       "serpApiCalls": 0,
       "leadsFound": 0,
