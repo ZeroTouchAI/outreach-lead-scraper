@@ -7115,5 +7115,37 @@
     "emailSource": null,
     "foundAt": "2026-12-22T19:50:52.705Z",
     "lastUpdatedAt": "2026-12-22T19:50:54.235Z"
+  },
+  {
+    "placeId": "ChIJ2y_MOiaIbIcRjcIERMhhxVg",
+    "name": "Aurora Chiropractic Health Care",
+    "address": "2220 S Fraser St, Aurora, CO 80014, USA",
+    "phone": "+1 303-750-9868",
+    "category": "chiropractor",
+    "searchLocation": "Aurora, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=6396626358512173709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-24T19:26:52.182Z",
+    "lastUpdatedAt": "2026-12-24T19:26:53.587Z"
+  },
+  {
+    "placeId": "ChIJR2v_yx2JbIcRUUbNdlWwq9g",
+    "name": "Southeast Aurora Chiropractic",
+    "address": "16691 E Smoky Hill Rd, Aurora, CO 80015, USA",
+    "phone": "+1 720-876-1206",
+    "category": "chiropractor",
+    "searchLocation": "Aurora, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=15612766414321829457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-24T19:26:52.182Z",
+    "lastUpdatedAt": "2026-12-24T19:26:55.282Z"
   }
 ]
