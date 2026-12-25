@@ -7147,5 +7147,37 @@
     "emailSource": null,
     "foundAt": "2026-12-24T19:26:52.182Z",
     "lastUpdatedAt": "2026-12-24T19:26:55.282Z"
+  },
+  {
+    "placeId": "ChIJzz-Q8jkd1YkRbKreHUdRxiA",
+    "name": "Simcoe Chiropractic Clinic (as per sign)",
+    "address": "848 Simcoe St S Unit 1, Oshawa, ON L1H 4K6, Canada",
+    "phone": "+1 905-436-7255",
+    "category": "chiropractor",
+    "searchLocation": "Oshawa, ON",
+    "primaryType": "chiropractor",
+    "googleMapsUrl": "https://maps.google.com/?cid=2361664420488063596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-25T19:14:21.346Z",
+    "lastUpdatedAt": "2026-12-25T19:14:23.963Z"
+  },
+  {
+    "placeId": "ChIJdXH3_gQe1YkRy1GvvhuEkgc",
+    "name": "Whitby Family Chiropractic",
+    "address": "1117 Brock St S, Whitby, ON L1N 4M1, Canada",
+    "phone": "+1 905-556-0076",
+    "category": "chiropractor",
+    "searchLocation": "Whitby, ON",
+    "primaryType": "medical_clinic",
+    "googleMapsUrl": "https://maps.google.com/?cid=545643759563395531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hasWebsite": false,
+    "status": "no_email_found",
+    "email": null,
+    "emailSource": null,
+    "foundAt": "2026-12-25T19:14:21.868Z",
+    "lastUpdatedAt": "2026-12-25T19:14:25.331Z"
   }
 ]

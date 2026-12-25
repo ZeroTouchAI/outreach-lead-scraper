@@ -487,10 +487,12 @@
       "Markham, ON",
       "Richmond Hill, ON",
       "Newmarket, ON",
-      "Aurora, ON"
+      "Aurora, ON",
+      "Oshawa, ON",
+      "Whitby, ON"
     ],
-    "leadsFound": 6,
-    "leadsEnriched": 6,
+    "leadsFound": 8,
+    "leadsEnriched": 8,
     "emailsFound": 0,
     "hitRate": null,
     "verdict": null

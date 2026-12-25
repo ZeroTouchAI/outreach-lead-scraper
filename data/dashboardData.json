@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-24T20:29:32.863Z",
+  "lastUpdated": "2026-12-25T19:14:25.678Z",
   "current": {
     "category": "chiropractor",
-    "cityIndex": 15,
+    "cityIndex": 17,
     "totalCities": 22,
-    "nextCity": "Oshawa, ON"
+    "nextCity": "Ajax, ON"
   },
   "leaderboard": {
     "completed": [
@@ -179,7 +179,7 @@
     ],
     "active": {
       "category": "chiropractor",
-      "leadsEnriched": 6,
+      "leadsEnriched": 8,
       "emailsFound": 0,
       "hitRate": 0
     },
@@ -187,23 +187,23 @@
   },
   "usage": {
     "today": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "category": "chiropractor",
-      "city": "Aurora, ON",
+      "city": "Whitby, ON",
       "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
       "emailsFound": 0
     },
     "thisMonth": {
-      "placesApiCalls": 48,
-      "serpApiCalls": 74
+      "placesApiCalls": 50,
+      "serpApiCalls": 76
     },
     "serpApiFreeTierLimit": 250,
-    "projectedMonthlySerpApiCalls": 96
+    "projectedMonthlySerpApiCalls": 94
   },
   "totals": {
-    "totalLeadsFound": 441,
+    "totalLeadsFound": 443,
     "totalEmailsFound": 16,
     "totalEmailsSent": 16,
     "totalNeedsReview": 0,
@@ -214,24 +214,6 @@
     "categoriesPending": 15
   },
   "dailyHistory": [
-    {
-      "date": "2026-10-25",
-      "category": "tattoo shop",
-      "city": "York, Toronto, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 0,
-      "leadsFound": 0,
-      "emailsFound": 0
-    },
-    {
-      "date": "2026-10-25",
-      "category": "tattoo shop",
-      "city": "East York, ON",
-      "placesApiCalls": 1,
-      "serpApiCalls": 2,
-      "leadsFound": 2,
-      "emailsFound": 0
-    },
     {
       "date": "2026-10-26",
       "category": "tattoo shop",
@@ -1292,6 +1274,24 @@
       "placesApiCalls": 1,
       "serpApiCalls": 2,
       "leadsFound": 2,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-25",
+      "category": "chiropractor",
+      "city": "Oshawa, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
+      "emailsFound": 0
+    },
+    {
+      "date": "2026-12-25",
+      "category": "chiropractor",
+      "city": "Whitby, ON",
+      "placesApiCalls": 1,
+      "serpApiCalls": 1,
+      "leadsFound": 1,
       "emailsFound": 0
     }
   ],
